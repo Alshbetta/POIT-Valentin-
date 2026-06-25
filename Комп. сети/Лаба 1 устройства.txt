@@ -1,0 +1,31 @@
+Роутеры(маршрутизаторы):
+	https://catalog.onliner.by/wrouter/asus/rtac86u
+
+	Asus RT-AC86U 
+	количество портов 4
+	скорость портов 1 гб/с
+	цена 512 б.р
+	(Ethernet) порт для витой пары - есть
+	(SFP) порт для оптоволкна - нет
+
+Коммутаторы(свитчи):
+	https://catalog.onliner.by/switch/dlink/dldgs121010p
+
+	D-Link Systems DGS-1210-10P
+	матрица - 20 Гбит/с
+	Порты Gigabit Ethernet - 8
+	цена 433 б.р.
+
+
+Кабели: 
+	http://blogsisadmina.ru/seti/osnovnye-vidy-kabelej-i-razemov-ispolzuemyx-pri-postroenii-lokalnyx-setej.html
+	https://www.ekk.by/kabel-svyazi/volokonno-opticheskiy-kabel/dlya-magistralnykh-setey-svyazi/okb/okbn-022-48p
+
+	имя КВПЭфВП-5е 2х2х0,52
+	цена/м  0.66 
+	категория 5e(до 100 мегабит)
+	витая пара
+
+	имя ОКБН-0,22-48П 8 kH
+	цена/м 2.94
+	оптоволокно
